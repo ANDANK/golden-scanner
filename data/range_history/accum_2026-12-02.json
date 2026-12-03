@@ -1,0 +1,26 @@
+{
+ "date": "2026-12-02",
+ "rows": [
+  {
+   "above_mid": true,
+   "afternoon_range_pct": 0.3809232949291391,
+   "breach": false,
+   "close": 7402.509765625,
+   "close_vs_read_pct": -0.043884761359467624,
+   "closed_above_high": false,
+   "closed_below_low": false,
+   "date": "2026-12-02",
+   "early_close": false,
+   "high": 7427.35986328125,
+   "interval": "5m",
+   "low": 7381.75,
+   "pos_pct": 52.641608410324494,
+   "range_pct": 0.6178733129847258,
+   "read": 7405.759765625,
+   "ticker": "SPX",
+   "window_end": 720
+  }
+ ],
+ "source": "accum",
+ "written_utc": "2026-12-03T20:59:04Z"
+}
