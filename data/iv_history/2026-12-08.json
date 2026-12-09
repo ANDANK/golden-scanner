@@ -1,0 +1,116 @@
+{
+  "date": "2026-12-08",
+  "saved_utc": "2026-12-09 04:59 UTC",
+  "rows": [
+    {
+      "ticker": "TQQQ",
+      "iv_atm": 0.7837,
+      "iv_otm": 0.8867,
+      "skew": 0.103,
+      "rv": 1.1655,
+      "iv_rv": 0.672,
+      "price": 48.19,
+      "dte": 21,
+      "spread_pct": 33.6
+    },
+    {
+      "ticker": "SOXL",
+      "iv_atm": 1.7476,
+      "iv_otm": 1.8623,
+      "skew": 0.1147,
+      "rv": 2.6707,
+      "iv_rv": 0.654,
+      "price": 32.65,
+      "dte": 21,
+      "spread_pct": 32.1
+    },
+    {
+      "ticker": "UPRO",
+      "iv_atm": 0.5636,
+      "iv_otm": 0.6323,
+      "skew": 0.0687,
+      "rv": 0.7714,
+      "iv_rv": 0.731,
+      "price": 119.93,
+      "dte": 21,
+      "spread_pct": 90.0
+    },
+    {
+      "ticker": "TECL",
+      "iv_atm": 1.041,
+      "iv_otm": 1.1167,
+      "skew": 0.0757,
+      "rv": 1.5566,
+      "iv_rv": 0.669,
+      "price": 108.92,
+      "dte": 36,
+      "spread_pct": 32.0
+    },
+    {
+      "ticker": "FAS",
+      "iv_atm": 0.5769,
+      "iv_otm": 0.6758,
+      "skew": 0.0989,
+      "rv": 0.498,
+      "iv_rv": 1.158,
+      "price": 159.06,
+      "dte": 21,
+      "spread_pct": 66.7
+    },
+    {
+      "ticker": "TNA",
+      "iv_atm": 0.6335,
+      "iv_otm": 0.6841,
+      "skew": 0.0506,
+      "rv": 0.6869,
+      "iv_rv": 0.922,
+      "price": 50.7,
+      "dte": 21,
+      "spread_pct": 62.7
+    },
+    {
+      "ticker": "LABU",
+      "iv_atm": 0.9114,
+      "iv_otm": 0.9681,
+      "skew": 0.0567,
+      "rv": 1.1346,
+      "iv_rv": 0.803,
+      "price": 238.6,
+      "dte": 21,
+      "spread_pct": 29.1
+    },
+    {
+      "ticker": "SPY",
+      "iv_atm": 0.1885,
+      "iv_otm": 0.3212,
+      "skew": 0.1327,
+      "rv": 0.2639,
+      "iv_rv": 0.714,
+      "price": 724.36,
+      "dte": 21,
+      "spread_pct": 1.6
+    },
+    {
+      "ticker": "QQQ",
+      "iv_atm": 0.2774,
+      "iv_otm": 0.3908,
+      "skew": 0.1134,
+      "rv": 0.4095,
+      "iv_rv": 0.677,
+      "price": 649.73,
+      "dte": 21,
+      "spread_pct": 2.0
+    },
+    {
+      "ticker": "IWM",
+      "iv_atm": 0.2225,
+      "iv_otm": 0.3333,
+      "skew": 0.1108,
+      "rv": 0.2342,
+      "iv_rv": 0.95,
+      "price": 270.49,
+      "dte": 21,
+      "spread_pct": 3.5
+    }
+  ]
+}
