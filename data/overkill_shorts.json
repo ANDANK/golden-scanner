@@ -1,8 +1,383 @@
 {
-  "updated": "2026-11-26",
+  "updated": "2026-12-08",
   "channel": "@overkilltrading",
   "note": "Non-crypto Shorts only. New-video detection runs twice daily via GitHub Actions (scripts/refresh_overkill_shorts.py, writes data/overkill_pending.json); picks are extracted on request in a Claude session. 'Dot' = his wave-indicator signal as stated in the video (Green=buy / Red=sell/trim / None=not formed). NFA.",
   "videos": [
+    {
+      "date": "2026-12-08",
+      "url": "https://www.youtube.com/shorts/1dYmB2hLZYY",
+      "title": "FIBONACCI INDICATOR 📈",
+      "channel": "@overkilltrading",
+      "channel_name": "OverKill",
+      "picks": [
+        {
+          "ticker": "LINK",
+          "bias": "Bullish",
+          "notes": "Chainlink is sitting at the bottom green line in the golden zone of the daily Fibonacci indicator, which the host views as an ideal level for accumulating.",
+          "price": 3.98
+        },
+        {
+          "ticker": "XRP",
+          "bias": "Bullish",
+          "notes": "XRP broke through the bottom of the indicator range where buyers stepped in at $0.65, putting it at the bottom of its trading range for accumulation.",
+          "price": 8.83
+        },
+        {
+          "ticker": "ETH",
+          "bias": "Bullish",
+          "notes": "Ethereum is trading in the bottom golden zone on the daily chart, with the host viewing it as an accumulation zone targeting a potential 92% to 93% move up to the top red zone.",
+          "price": 13.67
+        }
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "url": "https://www.youtube.com/shorts/xjCjKnFV9Tc",
+      "title": "$300k is (still) ALL YOU NEED live off dividends FOREVER [Best Monthly Dividend ETF Portfolio 2027]",
+      "channel": "@NolanGouveia",
+      "channel_name": "Nolan Gouveia",
+      "picks": [
+        {
+          "ticker": "SPYI",
+          "bias": "Bullish",
+          "notes": "He selects SPYI as his primary income holding, citing its ~11.43% annualized distribution, broad S&P 500 exposure, and potential tax efficiencies from Section 1256 index options despite its 0.68% expense ratio.",
+          "price": 50.35
+        },
+        {
+          "ticker": "QQQI",
+          "bias": "Bullish",
+          "notes": "He pairs QQQI with SPYI to capture Nasdaq 100 growth exposure and a ~14.09% distribution rate, though he warns against an all-QQQI allocation due to growth-stock concentration risk.",
+          "price": 48.72
+        },
+        {
+          "ticker": "",
+          "bias": "Neutral",
+          "notes": "Covered call ETFs cap upside while remaining fully exposed to major market drops, making them suitable for retirement cash flow rather than young investors in wealth-accumulation mode.",
+          "price": null
+        },
+        {
+          "ticker": "",
+          "bias": "Neutral",
+          "notes": "Investors must monitor net asset value (NAV) erosion and total return rather than distribution yield alone, as declining share prices can erase high payouts.",
+          "price": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "url": "https://www.youtube.com/shorts/dybt6E2-gZE",
+      "title": "Why your net worth explodes between year 15 and year 25 investing‼️",
+      "channel": "@FinancialEducation",
+      "channel_name": "Financial Ed",
+      "picks": [
+        {
+          "ticker": "",
+          "bias": "Neutral",
+          "notes": "Starting to invest early allows compound interest to accelerate dramatically; for example, contributing $1,000 monthly after a $10,000 initial investment at a 15% annual return yields $690,000 by year 15 and over $3 million by year 25.",
+          "price": null
+        },
+        {
+          "ticker": "",
+          "bias": "Neutral",
+          "notes": "To achieve long-term wealth compounding, investors should avoid destructive risk-taking such as using heavy margin, playing short-term call options, or holding exclusively speculative stocks.",
+          "price": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "url": "https://www.youtube.com/shorts/SSaaEKdAF74",
+      "title": "BUY HEAVY! These 5 Stocks Will Print Millionaires",
+      "channel": "@InvestwithHenry",
+      "channel_name": "Invest w/ Henry",
+      "picks": [
+        {
+          "ticker": "NVDA",
+          "bias": "Bullish",
+          "notes": "Nvidia's proprietary CUDA software ecosystem creates strong customer lock-in while the market transitions from AI training to compute-heavy inference demand. Currently trading around $133 per share, the host considers it cheap and projects a price target of $225 by end of 2027 if revalued to a 22-23 P/E ratio.",
+          "price": 130.87
+        },
+        {
+          "ticker": "SOFI",
+          "bias": "Bullish",
+          "notes": "Low customer acquisition costs combined with expanding lifetime customer value across multiple financial products provide strong operating leverage. If management executes on reaching 100 million products by 2030, the host expects the stock to rise above $30 per share.",
+          "price": 12.69
+        },
+        {
+          "ticker": "AMZN",
+          "bias": "Bullish",
+          "notes": "High buyer-intent digital advertising provides exceptionally high-margin revenue alongside AWS, which grew 39% year-over-year to $46 billion in quarterly revenue while accounting for 63% of operating profits. The host views Amazon as one of the cheapest Mega 7 tech stocks going into 2027.",
+          "price": 255.26
+        },
+        {
+          "ticker": "TSLA",
+          "bias": "Bullish",
+          "notes": "Tesla is shifting from hardware manufacturing toward high-margin software subscriptions, with full self-driving subscriptions growing 67% year-over-year to 1.74 million. Additionally, its energy storage division generated $2.9 billion in Q3 2026 revenue, positioning it as a key beneficiary of AI data center electricity demand.",
+          "price": 368.12
+        },
+        {
+          "ticker": "GOOGL",
+          "bias": "Bullish",
+          "notes": "Massive global distribution across Search, Android, Chrome, and YouTube gives Google an unmatched structural advantage to deploy new AI products directly to existing users. Substantial cash flows from search advertising and YouTube enable heavy reinvestment into AI and cloud infrastructure.",
+          "price": 287.75
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "url": "https://www.youtube.com/shorts/PgN0rMPxQzE",
+      "title": "Jobs Report: The Fed is About to Make a Bad Situation Worse",
+      "channel": "@ClearValueTax",
+      "channel_name": "ClearValue Tax",
+      "picks": [
+        {
+          "ticker": "",
+          "bias": "Neutral",
+          "notes": "The US labor market lost 6,000 jobs in November versus expectations of an 86,000 gain, alongside a 78,000 downward revision for September and October, signaling accelerating weakness in the labor market.",
+          "price": null
+        },
+        {
+          "ticker": "",
+          "bias": "Neutral",
+          "notes": "The official US unemployment rate declined from 4.1% to 4.0% despite job losses because discouraged job seekers who stopped searching were excluded from the active labor force.",
+          "price": null
+        },
+        {
+          "ticker": "",
+          "bias": "Neutral",
+          "notes": "The Federal Reserve is widely expected to raise interest rates by 25 basis points to 4.25% because it prioritizes the falling unemployment rate over job loss data.",
+          "price": null
+        },
+        {
+          "ticker": "",
+          "bias": "Neutral",
+          "notes": "Continued interest rate increases risk further damaging the labor market, reducing consumer spending, and worsening the servicing burden on the US government's $40 trillion debt load.",
+          "price": null
+        },
+        {
+          "ticker": "",
+          "bias": "Neutral",
+          "notes": "An eventual Fed pivot toward rate cuts and money printing is expected to spark inflation while driving a rebound in stocks, precious metals, and physical assets.",
+          "price": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "url": "https://www.youtube.com/shorts/LyTKkl2kcbs",
+      "title": "This Just Broke Bitcoin",
+      "channel": "@MinorityMindset",
+      "channel_name": "Minority Mindset",
+      "picks": [
+        {
+          "ticker": "",
+          "bias": "Neutral",
+          "notes": "Federal Reserve interest rate hikes aimed at strengthening the U.S. dollar weaken the investment case for holding alternative assets as a currency hedge.",
+          "price": null
+        },
+        {
+          "ticker": "",
+          "bias": "Neutral",
+          "notes": "Margin debt relative to GDP has reached historic highs, creating heightened market vulnerability to involuntary forced liquidations during sell-offs.",
+          "price": null
+        },
+        {
+          "ticker": "",
+          "bias": "Neutral",
+          "notes": "Consistently dollar-cost averaging into broad market index funds over the long term remains a proven strategy to build wealth through all economic cycles.",
+          "price": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "url": "https://www.youtube.com/shorts/VPUuGNuQHyM",
+      "title": "3 STOCKS TO WATCH NOW 🚨 DECEMBER 9 $TSLA",
+      "channel": "@overkilltrading",
+      "channel_name": "OverKill",
+      "picks": [
+        {
+          "ticker": "ORCL",
+          "bias": "Bullish",
+          "notes": "The host is looking to accumulate Oracle as it trades below $100 and under its 4-year moving average, waiting for the next green dot buy signal.",
+          "price": 97.18
+        },
+        {
+          "ticker": "US",
+          "bias": "Bullish",
+          "notes": "The host considers US a buy around $6 near its support level of $5.50 because it has triggered a buy signal.",
+          "price": null
+        },
+        {
+          "ticker": "TSLA",
+          "bias": "Bearish",
+          "notes": "Tesla is showing a red dot signal and is no longer in buying territory, with the host suggesting a stop loss around $335.",
+          "price": 364.7
+        }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "url": "https://www.youtube.com/shorts/Q57obm0r1y4",
+      "title": "“BUY U.S. STOCKS IMMEDIATELY” - Morgan Stanley & JP Morgan",
+      "channel": "@NolanGouveia",
+      "channel_name": "Nolan Gouveia",
+      "picks": [
+        {
+          "ticker": "",
+          "bias": "Neutral",
+          "notes": "Bitcoin faces a potential long-term risk from quantum computing breaking digital signatures, making it prudent to treat it as a speculative position sized so a sharp drop will not derail a financial plan.",
+          "price": null
+        },
+        {
+          "ticker": "AVGO",
+          "bias": "Bullish",
+          "notes": "Broadcom has pulled back roughly 30% from its $495 peak to around $344, creating an attractive long-term opportunity as host believes it is worth much more than its former high.",
+          "price": 310.22
+        },
+        {
+          "ticker": "MSFT",
+          "bias": "Bullish",
+          "notes": "Microsoft is down more than 16% from its peak near $559 to around $467, offering solid long-term upside potential through 2027.",
+          "price": 458.57
+        },
+        {
+          "ticker": "NVDA",
+          "bias": "Bullish",
+          "notes": "Nvidia has fallen approximately 38% from above $243 to around $151 due to delayed SEC filing reports and AI spending concerns, but its long-term earning power remains higher than its peak price.",
+          "price": 130.87
+        },
+        {
+          "ticker": "AMD",
+          "bias": "Bullish",
+          "notes": "AMD has dropped about 26% from roughly $659 to $490, presenting a strong long-term reset for investors looking past short-term volatility.",
+          "price": 428.69
+        },
+        {
+          "ticker": "META",
+          "bias": "Bullish",
+          "notes": "Meta is down around 21% from its near-$796 high to $628, which the host views as a substantial discount relative to its long-term growth power.",
+          "price": 650.6
+        },
+        {
+          "ticker": "",
+          "bias": "Neutral",
+          "notes": "November US payrolls fell by 6,000 against expectations of a 90,000 gain, alongside 78,000 in downward revisions, providing the Federal Reserve clear evidence of a cooling labor market.",
+          "price": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "url": "https://www.youtube.com/shorts/P0Rv65QwVGk",
+      "title": "They are Panic Selling at any price‼️",
+      "channel": "@FinancialEducation",
+      "channel_name": "Financial Ed",
+      "picks": [
+        {
+          "ticker": "",
+          "bias": "Neutral",
+          "notes": "Tax loss harvesting in heavily beaten-down AI and semiconductor stocks is expected to drive continued selling pressure over the next few weeks before the market reaches a true bottom.",
+          "price": null
+        },
+        {
+          "ticker": "",
+          "bias": "Neutral",
+          "notes": "Margin debt surged over 50% year-over-year to more than $1.5 trillion, causing severe portfolio liquidations during the tech pullback and underscoring the extreme risks of using leverage.",
+          "price": null
+        },
+        {
+          "ticker": "TSLA",
+          "bias": "Bearish",
+          "notes": "Tesla has lost investors money over the past five years and is falling behind autonomous ride competitors like Zoox and Waymo due to a lack of focus from leadership.",
+          "price": 364.7
+        },
+        {
+          "ticker": "AMD",
+          "bias": "Bullish",
+          "notes": "AMD is the host's top AI stock pick due to its strong execution, chip roadmap, and unique structure aligning tech customer incentives, becoming exceptionally attractive if it falls below $400.",
+          "price": 418.96
+        },
+        {
+          "ticker": "MU",
+          "bias": "Bullish",
+          "notes": "Micron is highlighted as a top 2027 bounce-back play if heavy tax loss selling pushes the stock price below $500.",
+          "price": 665.15
+        },
+        {
+          "ticker": "CAT",
+          "bias": "Bullish",
+          "notes": "Caterpillar is viewed as a compelling long-term buy if it drops below $500, supported by multi-year energy demand from data center buildouts.",
+          "price": 563.4
+        },
+        {
+          "ticker": "NFLX",
+          "bias": "Bullish",
+          "notes": "Host ranks Netflix as his #1 favorite stock to buy now, citing a low-risk profile and high reward potential over the next three to four years.",
+          "price": 59.46
+        },
+        {
+          "ticker": "RH",
+          "bias": "Bullish",
+          "notes": "Restoration Hardware is rated as a high-risk, high-reward buy that could climb to $300+ within 30 months if lower interest rates help revive the housing market.",
+          "price": 89.25
+        },
+        {
+          "ticker": "AXP",
+          "bias": "Bullish",
+          "notes": "American Express is selected as a top low-stress, long-term compounder stock around its $200 billion market capitalization.",
+          "price": 309.88
+        },
+        {
+          "ticker": "CELH",
+          "bias": "Bullish",
+          "notes": "Celsius is named a top growth play with significant margin and EPS expansion potential as it scales its 20% US energy drink market share internationally.",
+          "price": 35.1
+        },
+        {
+          "ticker": "SOFI",
+          "bias": "Bullish",
+          "notes": "SoFi is projected to scale from a $16 billion market cap to $160 billion long term if management avoids overleveraging the balance sheet.",
+          "price": 13.08
+        },
+        {
+          "ticker": "AMZN",
+          "bias": "Bullish",
+          "notes": "Amazon is recommended as a strong multi-year buy, though high AI CapEx numbers could cause short-term stock pressure in early 2027.",
+          "price": 259.43
+        },
+        {
+          "ticker": "META",
+          "bias": "Bullish",
+          "notes": "Meta is rated as a solid multi-year compounder, despite potential near-term weakness early next year driven by heavy CapEx spending.",
+          "price": 660.62
+        },
+        {
+          "ticker": "WYNN",
+          "bias": "Bullish",
+          "notes": "Wynn Resorts is seen as heavily undervalued at an $8.5 billion market cap, supported by high-value Las Vegas/Macau assets and upside from its upcoming Middle East resort.",
+          "price": 84.2
+        },
+        {
+          "ticker": "CRM",
+          "bias": "Bullish",
+          "notes": "Salesforce is considered a bargain at 11 to 13 times forward earnings if the company can maintain 10%+ annual SaaS growth.",
+          "price": 183.38
+        },
+        {
+          "ticker": "HNST",
+          "bias": "Bullish",
+          "notes": "The Honest Company is highlighted as a micro-cap value play at a $500 million market cap, with price targets of $5 to $7+ long-term.",
+          "price": 4.69
+        },
+        {
+          "ticker": "NKE",
+          "bias": "Bullish",
+          "notes": "Nike is viewed as an attractive long-term turnaround value stock at $34, down substantially from past highs of $150.",
+          "price": 34.38
+        }
+      ]
+    },
     {
       "date": "2026-11-26",
       "url": "https://www.youtube.com/shorts/uUwgZ-Yu6NY",
