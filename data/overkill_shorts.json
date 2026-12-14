@@ -1,8 +1,260 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-13",
   "channel": "@overkilltrading",
   "note": "Non-crypto Shorts only. New-video detection runs twice daily via GitHub Actions (scripts/refresh_overkill_shorts.py, writes data/overkill_pending.json); picks are extracted on request in a Claude session. 'Dot' = his wave-indicator signal as stated in the video (Green=buy / Red=sell/trim / None=not formed). NFA.",
   "videos": [
+    {
+      "date": "2026-12-12",
+      "url": "https://www.youtube.com/shorts/vo2-pyOvjZ8",
+      "title": "🚨BREAKING: Stock Market is FLIPPING Fast (How to Invest for 2027)",
+      "channel": "@NolanGouveia",
+      "channel_name": "Nolan Gouveia",
+      "picks": [
+        {
+          "ticker": "AVGO",
+          "bias": "Bullish",
+          "notes": "Extremely bullish on Broadcom after buying heavily at $283, pointing to $35.4 billion in quarterly revenue, $13.3 billion in free cash flow, and 245% growth in AI semiconductor revenue.",
+          "price": 350.8
+        },
+        {
+          "ticker": "",
+          "bias": "Neutral",
+          "notes": "The Fed raised its target range by 25 basis points to 4.00%–4.25%, with median projections pointing to around 4.6% by the end of 2027, implying roughly two more quarter-point hikes.",
+          "price": null
+        },
+        {
+          "ticker": "",
+          "bias": "Neutral",
+          "notes": "November headline CPI fell 0.1% month-over-month to 3.7% year-over-year, while core CPI rose 0.2% (2.9% year-over-year), showing inflation is moderating but remains well above the 2% target.",
+          "price": null
+        },
+        {
+          "ticker": "",
+          "bias": "Neutral",
+          "notes": "Investors should keep an emergency cash reserve of roughly one year of living expenses while working, or up to three years in retirement, to avoid forced selling during downturns.",
+          "price": null
+        },
+        {
+          "ticker": "",
+          "bias": "Neutral",
+          "notes": "Key economic dates to watch include the November PPI report on December 15th and PCE inflation alongside third-quarter GDP revisions on December 23rd.",
+          "price": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "url": "https://www.youtube.com/shorts/86IGtK4i7CQ",
+      "title": "The Stock Market “SHOULD” tank next 2 weeks",
+      "channel": "@FinancialEducation",
+      "channel_name": "Financial Ed",
+      "picks": [
+        {
+          "ticker": "",
+          "bias": "Neutral",
+          "notes": "The broader stock market faces high risk of a sharp selloff over the next two weeks, echoing late 2018 dynamics driven by tech/AI growth slowdown fears and hawkish Fed rhetoric around rate hikes.",
+          "price": null
+        },
+        {
+          "ticker": "",
+          "bias": "Neutral",
+          "notes": "The host advises against panic selling to avoid taxable events, planning instead to hold existing positions and deploy $200,000 into beaten-down housing and tax-loss-harvested tech stocks if the market tanks.",
+          "price": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "url": "https://www.youtube.com/shorts/KLh6BePiBCQ",
+      "title": "This $2,200 Nvidia Trade Makes $6,000 (Options Leap Trade)",
+      "channel": "@InvestwithHenry",
+      "channel_name": "Invest w/ Henry",
+      "picks": [
+        {
+          "ticker": "NVDA",
+          "bias": "Bullish",
+          "notes": "The host considers Nvidia a once-in-a-lifetime opportunity supported by its dominant CUDA ecosystem and software stickiness, projecting the stock will reach $175 to $185 per share by the end of 2027.",
+          "price": 127.53
+        },
+        {
+          "ticker": "",
+          "bias": "Neutral",
+          "notes": "To properly manage risk when trading options strategies like the poor man's covered call, keep position sizing to no more than 5% of your portfolio per trade.",
+          "price": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "url": "https://www.youtube.com/shorts/-OgF1GDOoMc",
+      "title": "Inflation is Worse Than You Think and It's Not Over",
+      "channel": "@ClearValueTax",
+      "channel_name": "ClearValue Tax",
+      "picks": [
+        {
+          "ticker": "",
+          "bias": "Neutral",
+          "notes": "US CPI inflation was reported at 3.7%, remaining well above the Federal Reserve's 2.0% target as a 4.6% decline in energy was offset by a 6.2% annualized increase in food prices.",
+          "price": null
+        },
+        {
+          "ticker": "",
+          "bias": "Neutral",
+          "notes": "Following the higher-than-expected inflation print, markets are pricing an 80.4% probability of the Federal Reserve raising interest rates from 4.25% to 4.5% at its January 27 meeting.",
+          "price": null
+        },
+        {
+          "ticker": "",
+          "bias": "Neutral",
+          "notes": "Markets price a 48.2% probability of the Fed raising rates to 4.75% by April, though the host cautions that reaching 4.75% risks serious damage to the economy, real estate, and financial markets.",
+          "price": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "url": "https://www.youtube.com/shorts/woqmxKLyJmA",
+      "title": "The Great “Rate Reset” Has Begun",
+      "channel": "@MinorityMindset",
+      "channel_name": "Minority Mindset",
+      "picks": [
+        {
+          "ticker": "",
+          "bias": "Neutral",
+          "notes": "The Federal Reserve raised interest rates by a quarter percent and indicated plans for multiple additional hikes in 2027 to combat inflation running near 4%.",
+          "price": null
+        },
+        {
+          "ticker": "",
+          "bias": "Neutral",
+          "notes": "Private equity firms and companies holding short-term loans from 2020 to 2022 face significant refinancing distress in 2026 and 2027 as low-rate debt resets at much higher borrowing costs.",
+          "price": null
+        },
+        {
+          "ticker": "",
+          "bias": "Neutral",
+          "notes": "A prolonged higher-rate environment typically pressures speculative tech and AI assets while favoring cash, Treasuries, and profitable, dividend-paying value investments.",
+          "price": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "url": "https://www.youtube.com/shorts/6maIUOkpBnY",
+      "title": "SMR $KLAR MARA STOCK ANALYSIS 📈 DECEMBER 12",
+      "channel": "@overkilltrading",
+      "channel_name": "OverKill",
+      "picks": [
+        {
+          "ticker": "SMR",
+          "bias": "Bullish",
+          "notes": "The host expects nuclear plays to rebound after a steep pullback and is waiting for a green dot buy signal to load up on shares.",
+          "price": 2.74
+        },
+        {
+          "ticker": "KLAR",
+          "bias": "Bullish",
+          "notes": "Holding from an entry at $12.50, the host highlights strong earnings, major partnerships, and technical breakout signals, targeting at least $20 with longer-term expectations of $30 to $40.",
+          "price": 15.38
+        },
+        {
+          "ticker": "MARA",
+          "bias": "Bullish",
+          "notes": "The host views crypto stocks as currently undervalued after being heavily beaten down, noting a prior signal at $5 and watching for a monthly buy signal around $4.50.",
+          "price": 4.64
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "url": "https://www.youtube.com/shorts/gjTnms9V76U",
+      "title": "🚨 URGENT: SPMO is down bad.. (Sell, Hold, Buy?)",
+      "channel": "@NolanGouveia",
+      "channel_name": "Nolan Gouveia",
+      "picks": [
+        {
+          "ticker": "SPMO",
+          "bias": "Bullish",
+          "notes": "Viewed as an attractive long-term buying opportunity after falling roughly 25% from its highs due to tech/AI valuation pullbacks. The ETF's rules-based momentum strategy offers adaptable sector exposure and historically stronger downside protection than pure growth funds like QQQ.",
+          "price": 122.51
+        },
+        {
+          "ticker": "",
+          "bias": "Neutral",
+          "notes": "Managing downside risk is essential for long-term compounding because recovering from steep portfolio drawdowns requires disproportionately large gains, such as needing a ~43% gain to recover from a 30% loss.",
+          "price": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "url": "https://www.youtube.com/shorts/rJ3jb_sdcow",
+      "title": "Everything just changed for Stocks‼️",
+      "channel": "@FinancialEducation",
+      "channel_name": "Financial Ed",
+      "picks": [
+        {
+          "ticker": "",
+          "bias": "Neutral",
+          "notes": "The host predicts the 10-year Treasury yield will plummet over the next 6 to 12 months as the market realizes inflation is contained, which will significantly reduce mortgage rates and capital costs.",
+          "price": null
+        },
+        {
+          "ticker": "CELH",
+          "bias": "Bullish",
+          "notes": "The host forecasts Celsius will exit 2027 at $50 or higher and reach over $100 by 2030, citing explosive growth in Alani Nu, corporate restructuring, and global expansion opportunities.",
+          "price": 34.83
+        },
+        {
+          "ticker": "AMD",
+          "bias": "Bullish",
+          "notes": "The host targets AMD at $1,000+ long term, highlighting its GPU and CPU growth alongside strategic positioning in physical AI via the acquisition of Robotech.ai.",
+          "price": 407.45
+        },
+        {
+          "ticker": "TLT",
+          "bias": "Bullish",
+          "notes": "The host projects TLT to reach the $100 range or higher over the next 6 to 12 months as Treasury yields fall, calling 2027 the year it becomes a major moneymaker.",
+          "price": 81.55
+        },
+        {
+          "ticker": "Z",
+          "bias": "Bullish",
+          "notes": "The host expects Zillow to climb higher in 2027 as declining interest rates revitalize housing market transactions and platform activity.",
+          "price": 28.45
+        },
+        {
+          "ticker": "HD",
+          "bias": "Bullish",
+          "notes": "The host anticipates Home Depot will be a moneymaker in 2027 as home improvement spending rebounds alongside housing turnover.",
+          "price": 345.15
+        },
+        {
+          "ticker": "CAT",
+          "bias": "Bullish",
+          "notes": "Despite near-term pressure from year-end tax-loss harvesting, the host expects Caterpillar to move higher in 2027.",
+          "price": 530.2
+        },
+        {
+          "ticker": "WHR",
+          "bias": "Bullish",
+          "notes": "The host views Whirlpool as likely to head higher in 2027 as long as the company avoids bankruptcy, benefiting from housing market improvements.",
+          "price": 20.49
+        },
+        {
+          "ticker": "RH",
+          "bias": "Bullish",
+          "notes": "The host is accumulating RH shares ahead of earnings, expecting substantial upside in 2027 due to the resilience and spending power of its ultra-luxury customer base.",
+          "price": 83.29
+        },
+        {
+          "ticker": "RKT",
+          "bias": "Bullish",
+          "notes": "The host forecasts Rocket to push higher in 2027 as lower mortgage rates spark an increase in home buying and refinancing volumes.",
+          "price": 14.87
+        }
+      ]
+    },
     {
       "date": "2026-12-08",
       "url": "https://www.youtube.com/shorts/1dYmB2hLZYY",
