@@ -24,8 +24,8 @@
    "above_mid": true,
    "afternoon_range_pct": 0.8944878017891242,
    "breach": false,
-   "close": 331.2799987792969,
-   "close_vs_read_pct": 0.7938243374653166,
+   "close": 331.2900085449219,
+   "close_vs_read_pct": 0.7968698656040002,
    "closed_above_high": true,
    "closed_below_low": false,
    "date": "2026-12-23",
@@ -81,8 +81,8 @@
    "above_mid": false,
    "afternoon_range_pct": 0.7855245371143571,
    "breach": false,
-   "close": 730.2000122070312,
-   "close_vs_read_pct": 0.4463818311864617,
+   "close": 730.22998046875,
+   "close_vs_read_pct": 0.4505042680655301,
    "closed_above_high": false,
    "closed_below_low": false,
    "date": "2026-12-23",
@@ -250,5 +250,5 @@
   }
  ],
  "source": "accum",
- "written_utc": "2026-12-24T01:24:33Z"
+ "written_utc": "2026-12-25T01:17:54Z"
 }
