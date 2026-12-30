@@ -1,116 +1,116 @@
 {
   "date": "2026-12-28",
-  "saved_utc": "2026-12-29 03:10 UTC",
+  "saved_utc": "2026-12-30 01:29 UTC",
   "rows": [
     {
       "ticker": "TQQQ",
-      "iv_atm": 0.5085,
-      "iv_otm": 0.6338,
-      "skew": 0.1253,
+      "iv_atm": 0.5039,
+      "iv_otm": 0.6406,
+      "skew": 0.1367,
       "rv": 0.8333,
-      "iv_rv": 0.61,
+      "iv_rv": 0.605,
       "price": 54.01,
-      "dte": 23,
-      "spread_pct": 84.4
+      "dte": 22,
+      "spread_pct": 79.0
     },
     {
       "ticker": "SOXL",
-      "iv_atm": 1.4351,
-      "iv_otm": 1.3555,
-      "skew": -0.0796,
+      "iv_atm": 1.252,
+      "iv_otm": 1.3887,
+      "skew": 0.1367,
       "rv": 1.9285,
-      "iv_rv": 0.744,
+      "iv_rv": 0.649,
       "price": 39.64,
-      "dte": 23,
-      "spread_pct": 15.4
+      "dte": 22,
+      "spread_pct": 13.5
     },
     {
       "ticker": "UPRO",
-      "iv_atm": 0.3832,
-      "iv_otm": 0.5198,
-      "skew": 0.1366,
+      "iv_atm": 0.4022,
+      "iv_otm": 0.501,
+      "skew": 0.0988,
       "rv": 0.6163,
-      "iv_rv": 0.622,
+      "iv_rv": 0.653,
       "price": 126.08,
-      "dte": 23,
-      "spread_pct": 86.8
+      "dte": 22,
+      "spread_pct": 47.6
     },
     {
       "ticker": "TECL",
-      "iv_atm": 2.4627,
+      "iv_atm": 2.4426,
       "iv_otm": 0.125,
-      "skew": -2.3377,
+      "skew": -2.3176,
       "rv": 1.168,
-      "iv_rv": 2.108,
+      "iv_rv": 2.091,
       "price": 98.17,
-      "dte": 16,
+      "dte": 15,
       "spread_pct": null
     },
     {
       "ticker": "FAS",
-      "iv_atm": 0.5514,
-      "iv_otm": 0.5563,
-      "skew": 0.0049,
+      "iv_atm": 0.5022,
+      "iv_otm": 0.5344,
+      "skew": 0.0322,
       "rv": 0.5099,
-      "iv_rv": 1.081,
+      "iv_rv": 0.985,
       "price": 155.94,
-      "dte": 23,
-      "spread_pct": 68.4
+      "dte": 22,
+      "spread_pct": 93.0
     },
     {
       "ticker": "TNA",
-      "iv_atm": 0.4836,
-      "iv_otm": 0.5283,
-      "skew": 0.0447,
+      "iv_atm": 0.5806,
+      "iv_otm": 0.5527,
+      "skew": -0.0279,
       "rv": 0.5399,
-      "iv_rv": 0.896,
+      "iv_rv": 1.075,
       "price": 48.88,
-      "dte": 23,
-      "spread_pct": 31.4
+      "dte": 22,
+      "spread_pct": 54.8
     },
     {
       "ticker": "LABU",
-      "iv_atm": 0.8164,
-      "iv_otm": 0.8285,
-      "skew": 0.0121,
+      "iv_atm": 0.7947,
+      "iv_otm": 0.8288,
+      "skew": 0.0341,
       "rv": 0.6897,
-      "iv_rv": 1.184,
+      "iv_rv": 1.152,
       "price": 225.09,
-      "dte": 23,
-      "spread_pct": 36.7
+      "dte": 22,
+      "spread_pct": 27.3
     },
     {
       "ticker": "SPY",
-      "iv_atm": 0.104,
-      "iv_otm": 0.2539,
-      "skew": 0.1499,
+      "iv_atm": 0.1043,
+      "iv_otm": 0.2522,
+      "skew": 0.1479,
       "rv": 0.2054,
-      "iv_rv": 0.506,
+      "iv_rv": 0.508,
       "price": 738.58,
-      "dte": 23,
-      "spread_pct": 4.3
+      "dte": 22,
+      "spread_pct": 2.2
     },
     {
       "ticker": "QQQ",
-      "iv_atm": 0.1577,
-      "iv_otm": 0.2977,
-      "skew": 0.14,
+      "iv_atm": 0.1627,
+      "iv_otm": 0.2986,
+      "skew": 0.1359,
       "rv": 0.2799,
-      "iv_rv": 0.563,
+      "iv_rv": 0.581,
       "price": 678.67,
-      "dte": 23,
-      "spread_pct": 3.3
+      "dte": 22,
+      "spread_pct": 2.0
     },
     {
       "ticker": "IWM",
-      "iv_atm": 0.13,
-      "iv_otm": 0.2676,
-      "skew": 0.1376,
+      "iv_atm": 0.1366,
+      "iv_otm": 0.2671,
+      "skew": 0.1305,
       "rv": 0.1792,
-      "iv_rv": 0.725,
+      "iv_rv": 0.762,
       "price": 267.21,
-      "dte": 23,
-      "spread_pct": 14.0
+      "dte": 22,
+      "spread_pct": 9.5
     }
   ]
 }
