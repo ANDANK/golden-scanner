@@ -1,8 +1,290 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-31",
   "channel": "@overkilltrading",
   "note": "Non-crypto Shorts only. New-video detection runs twice daily via GitHub Actions (scripts/refresh_overkill_shorts.py, writes data/overkill_pending.json); picks are extracted on request in a Claude session. 'Dot' = his wave-indicator signal as stated in the video (Green=buy / Red=sell/trim / None=not formed). NFA.",
   "videos": [
+    {
+      "date": "2026-12-30",
+      "url": "https://www.youtube.com/shorts/_uQvIbXgEkc",
+      "title": "3 STOCKS TO WATCH IN 2027 📈 (PART 6) $IONQ",
+      "channel": "@overkilltrading",
+      "channel_name": "OverKill",
+      "picks": [
+        {
+          "ticker": "IONQ",
+          "bias": "Bullish",
+          "notes": "Revenue is growing quarter-over-quarter ahead of record earnings, with the chart showing a bullish MACD crossover and support at the 4-year moving average. The host expects the stock to take off in 2027.",
+          "price": 33.92
+        },
+        {
+          "ticker": "GDRX",
+          "bias": "Bullish",
+          "notes": "The company has reported two consecutive profitable quarters and formed a double bottom at $2. The host sees substantial upside toward previous highs of $50 to $60, suggesting a stop loss around $1.70.",
+          "price": 2.02
+        },
+        {
+          "ticker": "RUN",
+          "bias": "Bullish",
+          "notes": "The stock is setting up around $8 after declining from $20 in June. The host anticipates green energy and solar stocks will perform strongly with Democrats taking control of Congress.",
+          "price": 8.34
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "url": "https://www.youtube.com/shorts/_OHd9JoACkA",
+      "title": "Plan to Retire With $1 Million or More? Watch This First",
+      "channel": "@NolanGouveia",
+      "channel_name": "Nolan Gouveia",
+      "picks": [
+        {
+          "ticker": "",
+          "bias": "Neutral",
+          "notes": "Structuring a retirement portfolio into distinct buckets of cash reserves, fixed income, and long-term stocks helps mitigate sequence of returns risk by preventing forced stock sales during market downturns.",
+          "price": null
+        },
+        {
+          "ticker": "",
+          "bias": "Neutral",
+          "notes": "Diversifying assets across traditional, Roth, and taxable brokerage accounts provides tax flexibility to minimize ordinary income taxation, manage tax brackets, and reduce future Medicare premiums.",
+          "price": null
+        },
+        {
+          "ticker": "",
+          "bias": "Neutral",
+          "notes": "Maintaining a stock allocation in retirement is necessary to preserve purchasing power over 20 to 30 years, as even a modest 3% average inflation rate can more than double annual living expenses.",
+          "price": null
+        },
+        {
+          "ticker": "",
+          "bias": "Neutral",
+          "notes": "Delaying Social Security claims up to age 70 significantly increases monthly benefit payouts compared to claiming at age 62, though individual health, spousal factors, and existing portfolio assets should dictate the timing.",
+          "price": null
+        },
+        {
+          "ticker": "",
+          "bias": "Neutral",
+          "notes": "The early retirement years before required minimum distributions (RMDs) begin at age 75 present a strategic window of lower taxable income to execute Roth conversions at lower tax rates.",
+          "price": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "url": "https://www.youtube.com/shorts/K-pxnENI204",
+      "title": "It’s your last chance‼️",
+      "channel": "@FinancialEducation",
+      "channel_name": "Financial Ed",
+      "picks": [
+        {
+          "ticker": "",
+          "bias": "Neutral",
+          "notes": "Over the past 30 years, the Nasdaq returned over 1,800% and the S&P 500 nearly 900%, while the U.S. dollar lost over 53% of its purchasing power, demonstrating the necessity of long-term asset investing.",
+          "price": null
+        },
+        {
+          "ticker": "",
+          "bias": "Neutral",
+          "notes": "For tax-loss harvesting, the IRS determines the tax year using the trade date rather than the settlement date. Realized losses offset capital gains first, then up to $3,000 of ordinary income, with excess losses carrying forward indefinitely.",
+          "price": null
+        },
+        {
+          "ticker": "",
+          "bias": "Neutral",
+          "notes": "Core investing discipline requires pruning low-conviction holdings before year-end, listening to all quarterly earnings calls, and maintaining detailed revenue and EPS projections.",
+          "price": null
+        },
+        {
+          "ticker": "SOFI",
+          "bias": "Bullish",
+          "notes": "Host expects SOFI to return 20%+ in 2027 due to robust member growth, improving EPS trends, and strong operational positioning.",
+          "price": 13.15
+        },
+        {
+          "ticker": "NFLX",
+          "bias": "Bullish",
+          "notes": "Host views Netflix as severely undervalued at a forward P/E of roughly 15-17 and anticipates a 20%+ return in 2027.",
+          "price": 64.6
+        },
+        {
+          "ticker": "AXP",
+          "bias": "Bullish",
+          "notes": "Host sees American Express generating 20%+ returns in 2027, calling it an attractive value and dividend play with a dominant hold on high-income spenders.",
+          "price": 306.86
+        },
+        {
+          "ticker": "WYNN",
+          "bias": "Bullish",
+          "notes": "Host expects a 20%+ return in 2027 driven by the opening of its multi-billion-dollar resort in the UAE, where Wynn maintains a 40% ownership stake and operating control.",
+          "price": 81.13
+        },
+        {
+          "ticker": "NKE",
+          "bias": "Bullish",
+          "notes": "Host projects a 20%+ return for Nike in 2027, expecting revenue growth, margin expansion, and EPS acceleration once China market resets conclude.",
+          "price": 33.69
+        },
+        {
+          "ticker": "CRM",
+          "bias": "Bullish",
+          "notes": "Host expects Salesforce to deliver 20%+ returns in 2027 as tax-loss selling pressure subsides and revenue and EPS deliver upside surprises.",
+          "price": 156.03
+        },
+        {
+          "ticker": "RH",
+          "bias": "Bullish",
+          "notes": "Host projects 20%+ gains in 2027 on expectations that mortgage rates lower sustainably, unfreezing the housing market while RH maintains a low capital-investment cycle.",
+          "price": 55.06
+        },
+        {
+          "ticker": "CELH",
+          "bias": "Bullish",
+          "notes": "Host expects Celsius to return 20%+ in 2027, anticipating strong top-line revenue growth, margin recovery, and EPS expansion.",
+          "price": 33.05
+        },
+        {
+          "ticker": "ELF",
+          "bias": "Bullish",
+          "notes": "Host projects 20%+ returns in 2027 driven by sustained core brand momentum and continued strength in consumer beauty spending.",
+          "price": 96.47
+        },
+        {
+          "ticker": "EL",
+          "bias": "Bullish",
+          "notes": "Host anticipates 20%+ upside in 2027 as Estée Lauder continues its multi-year fundamental recovery alongside rebounding consumer confidence.",
+          "price": 102.3
+        },
+        {
+          "ticker": "CAKE",
+          "bias": "Bullish",
+          "notes": "Host prefers Cheesecake Factory over Cava and Dutch Bros due to its modest ~18 forward P/E, steady dividend, and strong 11% same-store sales growth at its Flower Child concept.",
+          "price": 93.67
+        },
+        {
+          "ticker": "BROS",
+          "bias": "Bullish",
+          "notes": "Host regards Dutch Bros as a reliable double-digit annual compounder over the next decade, citing high store volumes ($2.1M per unit), ~30% revenue growth, and clean cash flows.",
+          "price": 32.99
+        },
+        {
+          "ticker": "CAVA",
+          "bias": "Neutral",
+          "notes": "Host views Cava as a high risk-reward play due to its steep forward P/E (~79), messy near-term EPS, and lackluster 3.1% same-restaurant sales growth.",
+          "price": 54.41
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "url": "https://www.youtube.com/shorts/tjFhqw7kHH4",
+      "title": "Why I Love the Wheel Strategy",
+      "channel": "@InvestwithHenry",
+      "channel_name": "Invest w/ Henry",
+      "picks": [
+        {
+          "ticker": "",
+          "bias": "Neutral",
+          "notes": "The wheel strategy allows investors to buy stocks below current market prices with lower risk than standard stock buying by selling put options to set entry and exit prices.",
+          "price": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "url": "https://www.youtube.com/shorts/TvCwbumF2VM",
+      "title": "Once You Reach This Net Worth, Money Stops Mattering in Retirement",
+      "channel": "@NolanGouveia",
+      "channel_name": "Nolan Gouveia",
+      "picks": [
+        {
+          "ticker": "",
+          "bias": "Neutral",
+          "notes": "The investment growth crossover point occurs when expected annual portfolio returns exceed your annual savings contributions, calculated by dividing your annual contribution amount by your assumed return rate.",
+          "price": null
+        },
+        {
+          "ticker": "",
+          "bias": "Neutral",
+          "notes": "Coast FIRE is reached when your existing portfolio is large enough to compound to your target retirement goal without requiring any additional annual contributions.",
+          "price": null
+        },
+        {
+          "ticker": "",
+          "bias": "Neutral",
+          "notes": "Retirement targets must account for inflation and account taxation; for instance, at 3% annual inflation over 20 years, a nominal $1.93 million portfolio provides only about $1.07 million in today's purchasing power.",
+          "price": null
+        },
+        {
+          "ticker": "",
+          "bias": "Neutral",
+          "notes": "Retirement plans should be stress-tested against conservative historical returns and severe downturns like 2008's 37% drop rather than relying solely on standard long-term average returns.",
+          "price": null
+        },
+        {
+          "ticker": "",
+          "bias": "Neutral",
+          "notes": "Full financial independence can be calculated using the 4% rule, where your required portfolio balance equals 25 times your expected annual living expenses minus external income like Social Security.",
+          "price": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "url": "https://www.youtube.com/shorts/wGuahHkTH4M",
+      "title": "7 Stocks to buy for 2027‼️",
+      "channel": "@FinancialEducation",
+      "channel_name": "Financial Ed",
+      "picks": [
+        {
+          "ticker": "SOFI",
+          "bias": "Bullish",
+          "notes": "SoFi is trading around $12 with a 2027 price target of $20+ and long-term potential of $50-$100. Driven by its digital-first model for younger demographics and strong member growth exceeding 17 million, it has massive upside to become a top financial institution under CEO Anthony Noto.",
+          "price": 13.31
+        },
+        {
+          "ticker": "AXP",
+          "bias": "Bullish",
+          "notes": "American Express trades around $300 with a 2027 target of $350+ and long-term target of $800+. It features an exceptionally sticky customer base, high fee margins, low disruption risk, and potential for P/E multiple expansion over time.",
+          "price": 302.54
+        },
+        {
+          "ticker": "NFLX",
+          "bias": "Bullish",
+          "notes": "Netflix trades around $60 with an $80+ target in 2027 and $150+ long-term target. It shows expanding operating margins and cash flows, trades at historically low valuations, and could leverage AI to lower content production costs.",
+          "price": 64.75
+        },
+        {
+          "ticker": "WYNN",
+          "bias": "Bullish",
+          "notes": "Wynn Resorts trades around $70 with a 2027 target of $100+ and a long-term target of $250+. The company owns high-margin assets in Macau and Las Vegas, a premier vacant strip land parcel worth ~$1 billion, and a major Middle East resort opening in late 2027.",
+          "price": 78.89
+        },
+        {
+          "ticker": "RH",
+          "bias": "Bullish",
+          "notes": "RH trades in the $50s with a 2027 target of $100+ and long-term upside to $400+. While high-risk due to housing market weakness, lowered mortgage rates in coming years could unlock massive turnaround growth for its ultra-luxury furniture brand.",
+          "price": 56.53
+        },
+        {
+          "ticker": "CRM",
+          "bias": "Bullish",
+          "notes": "Salesforce is trading around $150 with a 2027 target of $200+ and a long-term target of $350+. The SaaS company continues to deliver solid double-digit revenue and operating income growth, raising its fiscal 2027 guidance under CEO Marc Benioff.",
+          "price": 153.8
+        },
+        {
+          "ticker": "CELH",
+          "bias": "Bullish",
+          "notes": "Celsius holds roughly 20% US energy drink market share across its Celsius, Alani, and Rockstar brands. The host projects the stock reaching $50+ in 2027 and $100+ long term as it expands domestically and internationally.",
+          "price": 35.2
+        },
+        {
+          "ticker": "",
+          "bias": "Neutral",
+          "notes": "Investors should stay diversified across growth, value, and dividend stocks while accumulating cash during market highs to deploy during market corrections.",
+          "price": null
+        }
+      ]
+    },
     {
       "date": "2026-12-12",
       "url": "https://www.youtube.com/shorts/vo2-pyOvjZ8",

@@ -1,41 +1,419 @@
 {
-  "checked": "2026-12-13",
+  "checked": "2026-12-31",
   "pending": [
     {
-      "video_id": "Ba3-z_LdZZ0",
-      "title": "OVERKILL TRADING COURSE 📈",
-      "date": "2026-12-13",
-      "channel": "@overkilltrading",
-      "channel_name": "OverKill",
+      "video_id": "zlN0ywcxSN8",
+      "title": "I Started With Just $2,000",
+      "date": "2026-12-30",
+      "channel": "@InvestwithHenry",
+      "channel_name": "Invest w/ Henry",
       "reason": "queued",
-      "url": "https://www.youtube.com/shorts/Ba3-z_LdZZ0"
+      "url": "https://www.youtube.com/shorts/zlN0ywcxSN8"
     },
     {
-      "video_id": "VuaWm2gsKG4",
-      "title": "3 STOCKS READY TO EXPLODE IN 2027 📈 DECEMBER 12 $NFLX",
-      "date": "2026-12-13",
-      "channel": "@overkilltrading",
-      "channel_name": "OverKill",
+      "video_id": "BBL98RIFTF8",
+      "title": "Is 2% a Month Good?",
+      "date": "2026-12-30",
+      "channel": "@InvestwithHenry",
+      "channel_name": "Invest w/ Henry",
       "reason": "queued",
-      "url": "https://www.youtube.com/shorts/VuaWm2gsKG4"
+      "url": "https://www.youtube.com/shorts/BBL98RIFTF8"
     },
     {
-      "video_id": "HM-UBxRgiGE",
-      "title": "3 STOCKS SET TO EXPLODE IN 2027 📈 (BLACKROCK JUST BOUGHT ONE OF THEM) - DECEMBER 11",
-      "date": "2026-12-12",
-      "channel": "@overkilltrading",
-      "channel_name": "OverKill",
-      "reason": "queued",
-      "url": "https://www.youtube.com/shorts/HM-UBxRgiGE"
+      "video_id": "TLKcArG2W6c",
+      "title": "Hey it’s me again in your feed, have a minute?,",
+      "date": "2026-12-30",
+      "channel": "@InTheMoneyAdam",
+      "channel_name": "In The Money",
+      "reason": "failed",
+      "url": "https://www.youtube.com/shorts/TLKcArG2W6c"
     },
     {
-      "video_id": "TlMcun-v9KE",
-      "title": "XRP SETTING UP FOR A MOVE 📈 DEC 11 $XRP",
-      "date": "2026-12-12",
+      "video_id": "KhX7Lca6OoA",
+      "title": "Roth IRA Mistakes You Can't Afford to Make in 2027",
+      "date": "2026-12-30",
+      "channel": "@ClearValueTax",
+      "channel_name": "ClearValue Tax",
+      "reason": "failed",
+      "url": "https://www.youtube.com/shorts/KhX7Lca6OoA"
+    },
+    {
+      "video_id": "ltAoqgvxuGM",
+      "title": "The System Wants To Keep You Poor — Here's How To Break Out",
+      "date": "2026-12-30",
+      "channel": "@MinorityMindset",
+      "channel_name": "Minority Mindset",
+      "reason": "failed",
+      "url": "https://www.youtube.com/shorts/ltAoqgvxuGM"
+    },
+    {
+      "video_id": "MLyhZ12KzME",
+      "title": "CHART REQUESTS LIVE 📈",
+      "date": "2026-12-30",
+      "channel": "@overkilltrading",
+      "channel_name": "OverKill",
+      "reason": "failed",
+      "url": "https://www.youtube.com/shorts/MLyhZ12KzME"
+    },
+    {
+      "video_id": "jXoDYAHym68",
+      "title": "3 STOCKS TO WATCH 2027 📈 (PART 4) $NOW",
+      "date": "2026-12-29",
       "channel": "@overkilltrading",
       "channel_name": "OverKill",
       "reason": "queued",
-      "url": "https://www.youtube.com/shorts/TlMcun-v9KE"
+      "url": "https://www.youtube.com/shorts/jXoDYAHym68"
+    },
+    {
+      "video_id": "qXECKaT56qc",
+      "title": "3 STOCKS TO WATCH IN 2027 📈 DEC 29 $COIN",
+      "date": "2026-12-29",
+      "channel": "@overkilltrading",
+      "channel_name": "OverKill",
+      "reason": "queued",
+      "url": "https://www.youtube.com/shorts/qXECKaT56qc"
+    },
+    {
+      "video_id": "Z4lAV7pQIps",
+      "title": "Family Transport LLC how to download the trading indicators 📈",
+      "date": "2026-12-29",
+      "channel": "@overkilltrading",
+      "channel_name": "OverKill",
+      "reason": "queued",
+      "url": "https://www.youtube.com/shorts/Z4lAV7pQIps"
+    },
+    {
+      "video_id": "UW7ySy21UTo",
+      "title": "3 STOCKS NOW 📈 DEC 29 $MU",
+      "date": "2026-12-29",
+      "channel": "@overkilltrading",
+      "channel_name": "OverKill",
+      "reason": "queued",
+      "url": "https://www.youtube.com/shorts/UW7ySy21UTo"
+    },
+    {
+      "video_id": "bCEdu9ISXOE",
+      "title": "My Rough Start Trading Options",
+      "date": "2026-12-29",
+      "channel": "@InvestwithHenry",
+      "channel_name": "Invest w/ Henry",
+      "reason": "queued",
+      "url": "https://www.youtube.com/shorts/bCEdu9ISXOE"
+    },
+    {
+      "video_id": "lud0uiXF8HE",
+      "title": "What Is an Option?",
+      "date": "2026-12-29",
+      "channel": "@InvestwithHenry",
+      "channel_name": "Invest w/ Henry",
+      "reason": "queued",
+      "url": "https://www.youtube.com/shorts/lud0uiXF8HE"
+    },
+    {
+      "video_id": "XPWsLE-rdtQ",
+      "title": "OVERKILL PORTFOLIO UPDATE 📈 DEC 28 $BTC",
+      "date": "2026-12-28",
+      "channel": "@overkilltrading",
+      "channel_name": "OverKill",
+      "reason": "queued",
+      "url": "https://www.youtube.com/shorts/XPWsLE-rdtQ"
+    },
+    {
+      "video_id": "n_qVD74nXXQ",
+      "title": "3 STOCKS READY TO EXPLODE IN 2027 🚨 DECEMBER 28",
+      "date": "2026-12-28",
+      "channel": "@overkilltrading",
+      "channel_name": "OverKill",
+      "reason": "queued",
+      "url": "https://www.youtube.com/shorts/n_qVD74nXXQ"
+    },
+    {
+      "video_id": "czxdqvBxX4g",
+      "title": "3 STOCKS SET TO EXPLODE IN 2027 📈 (PART 1) $UBER",
+      "date": "2026-12-28",
+      "channel": "@overkilltrading",
+      "channel_name": "OverKill",
+      "reason": "queued",
+      "url": "https://www.youtube.com/shorts/czxdqvBxX4g"
+    },
+    {
+      "video_id": "AmfUCjwPz-Q",
+      "title": "NVIDIA Is Too Cheap… Here's My $1,400 Trade",
+      "date": "2026-12-28",
+      "channel": "@InvestwithHenry",
+      "channel_name": "Invest w/ Henry",
+      "reason": "queued",
+      "url": "https://www.youtube.com/shorts/AmfUCjwPz-Q"
+    },
+    {
+      "video_id": "ZzlJilVXltA",
+      "title": "Need Safe, Consistent Income?",
+      "date": "2026-12-28",
+      "channel": "@InvestwithHenry",
+      "channel_name": "Invest w/ Henry",
+      "reason": "queued",
+      "url": "https://www.youtube.com/shorts/ZzlJilVXltA"
+    },
+    {
+      "video_id": "RIfsSwSompg",
+      "title": "Do This Before January 1st to Lower Your Taxes",
+      "date": "2026-12-28",
+      "channel": "@ClearValueTax",
+      "channel_name": "ClearValue Tax",
+      "reason": "queued",
+      "url": "https://www.youtube.com/shorts/RIfsSwSompg"
+    },
+    {
+      "video_id": "y_ujqJNYkiU",
+      "title": "The Tide Is Going Out — And A Lot Of People Are About To Get Exposed",
+      "date": "2026-12-28",
+      "channel": "@MinorityMindset",
+      "channel_name": "Minority Mindset",
+      "reason": "queued",
+      "url": "https://www.youtube.com/shorts/y_ujqJNYkiU"
+    },
+    {
+      "video_id": "S0qIOc2q9Zc",
+      "title": "Buying Options = Lottery Tickets?",
+      "date": "2026-12-27",
+      "channel": "@InvestwithHenry",
+      "channel_name": "Invest w/ Henry",
+      "reason": "queued",
+      "url": "https://www.youtube.com/shorts/S0qIOc2q9Zc"
+    },
+    {
+      "video_id": "BflIkUT0yJo",
+      "title": "The Most Consistent Options Strategy",
+      "date": "2026-12-26",
+      "channel": "@InvestwithHenry",
+      "channel_name": "Invest w/ Henry",
+      "reason": "queued",
+      "url": "https://www.youtube.com/shorts/BflIkUT0yJo"
+    },
+    {
+      "video_id": "Rf82uqS1J08",
+      "title": "Do These 7 Things In 2027 To Build Wealth Faster Than 99% Of People",
+      "date": "2026-12-25",
+      "channel": "@MinorityMindset",
+      "channel_name": "Minority Mindset",
+      "reason": "queued",
+      "url": "https://www.youtube.com/shorts/Rf82uqS1J08"
+    },
+    {
+      "video_id": "h6juQNO_iV8",
+      "title": "Home Prices Are Finally Falling Going Into 2027",
+      "date": "2026-12-24",
+      "channel": "@ClearValueTax",
+      "channel_name": "ClearValue Tax",
+      "reason": "queued",
+      "url": "https://www.youtube.com/shorts/h6juQNO_iV8"
+    },
+    {
+      "video_id": "_D2p0Fu18gc",
+      "title": "XRP GIVING THE SIGNAL 🟢📈 DECEMBER 23 $XRP",
+      "date": "2026-12-23",
+      "channel": "@overkilltrading",
+      "channel_name": "OverKill",
+      "reason": "queued",
+      "url": "https://www.youtube.com/shorts/_D2p0Fu18gc"
+    },
+    {
+      "video_id": "LfHfp_-Z1V4",
+      "title": "DON’T BUY NVDA TIL YOU WATCH THIS‼️ $NVDA",
+      "date": "2026-12-23",
+      "channel": "@overkilltrading",
+      "channel_name": "OverKill",
+      "reason": "queued",
+      "url": "https://www.youtube.com/shorts/LfHfp_-Z1V4"
+    },
+    {
+      "video_id": "VX-ojvjdT68",
+      "title": "NVDA GIVING THE SIGNAL 📈 DRCEMBER 23 $NVDA",
+      "date": "2026-12-23",
+      "channel": "@overkilltrading",
+      "channel_name": "OverKill",
+      "reason": "queued",
+      "url": "https://www.youtube.com/shorts/VX-ojvjdT68"
+    },
+    {
+      "video_id": "uBbVJne4sDQ",
+      "title": "Trump's 2027 \"Golden Age\" Plan - Prepare Now",
+      "date": "2026-12-23",
+      "channel": "@MinorityMindset",
+      "channel_name": "Minority Mindset",
+      "reason": "queued",
+      "url": "https://www.youtube.com/shorts/uBbVJne4sDQ"
+    },
+    {
+      "video_id": "IuI2PaNo-hA",
+      "title": "ETHEREUM GIVING THE SIGNAL 🟢🚨 DEC 22 $ETH",
+      "date": "2026-12-22",
+      "channel": "@overkilltrading",
+      "channel_name": "OverKill",
+      "reason": "queued",
+      "url": "https://www.youtube.com/shorts/IuI2PaNo-hA"
+    },
+    {
+      "video_id": "pN20A0WO-jA",
+      "title": "ORCL IREN SYM STOCK ANALYSIS 📈 DEC 22 $IREN",
+      "date": "2026-12-22",
+      "channel": "@overkilltrading",
+      "channel_name": "OverKill",
+      "reason": "queued",
+      "url": "https://www.youtube.com/shorts/pN20A0WO-jA"
+    },
+    {
+      "video_id": "IunGtdKbz_8",
+      "title": "THESE 4 STOCKS LOOK BULLISH 📈 DECEMBER 22",
+      "date": "2026-12-22",
+      "channel": "@overkilltrading",
+      "channel_name": "OverKill",
+      "reason": "queued",
+      "url": "https://www.youtube.com/shorts/IunGtdKbz_8"
+    },
+    {
+      "video_id": "7-lg7H3nK-g",
+      "title": "Best Investment To Get Very Rich in 2027",
+      "date": "2026-12-22",
+      "channel": "@NolanGouveia",
+      "channel_name": "Nolan Gouveia",
+      "reason": "queued",
+      "url": "https://www.youtube.com/shorts/7-lg7H3nK-g"
+    },
+    {
+      "video_id": "fmrzKhvp-sw",
+      "title": "If You Have $100,000 Invested, You Need to Watch This NOW",
+      "date": "2026-12-21",
+      "channel": "@InvestwithHenry",
+      "channel_name": "Invest w/ Henry",
+      "reason": "queued",
+      "url": "https://www.youtube.com/shorts/fmrzKhvp-sw"
+    },
+    {
+      "video_id": "qVToWUi1wZU",
+      "title": "Silver Crashed 64% and I'm Buying It in the Stock Market",
+      "date": "2026-12-21",
+      "channel": "@ClearValueTax",
+      "channel_name": "ClearValue Tax",
+      "reason": "queued",
+      "url": "https://www.youtube.com/shorts/qVToWUi1wZU"
+    },
+    {
+      "video_id": "IQyvfLTDoAw",
+      "title": "How To Build A $1M Stock Market Portfolio In 2027 - MASTERCLASS",
+      "date": "2026-12-21",
+      "channel": "@MinorityMindset",
+      "channel_name": "Minority Mindset",
+      "reason": "queued",
+      "url": "https://www.youtube.com/shorts/IQyvfLTDoAw"
+    },
+    {
+      "video_id": "hsMRbaOYtco",
+      "title": "Don't Buy Nvidia Stock Until You See This Options Strategy",
+      "date": "2026-12-20",
+      "channel": "@InvestwithHenry",
+      "channel_name": "Invest w/ Henry",
+      "reason": "queued",
+      "url": "https://www.youtube.com/shorts/hsMRbaOYtco"
+    },
+    {
+      "video_id": "uU3hy9PZAsg",
+      "title": "My S&P 500 Price Prediction by 2030 (Finance Professor Explains)",
+      "date": "2026-12-19",
+      "channel": "@NolanGouveia",
+      "channel_name": "Nolan Gouveia",
+      "reason": "queued",
+      "url": "https://www.youtube.com/shorts/uU3hy9PZAsg"
+    },
+    {
+      "video_id": "klLnadjLiGc",
+      "title": "#1 best life changing stock to buy for 2027 is…",
+      "date": "2026-12-18",
+      "channel": "@FinancialEducation",
+      "channel_name": "Financial Ed",
+      "reason": "queued",
+      "url": "https://www.youtube.com/shorts/klLnadjLiGc"
+    },
+    {
+      "video_id": "2SYYY1gS664",
+      "title": "Trump Is About To Change Your Mortgage Forever",
+      "date": "2026-12-18",
+      "channel": "@MinorityMindset",
+      "channel_name": "Minority Mindset",
+      "reason": "queued",
+      "url": "https://www.youtube.com/shorts/2SYYY1gS664"
+    },
+    {
+      "video_id": "eDd4OhbOZNo",
+      "title": "Want to retire early? YOU MUST DO THIS ASAP",
+      "date": "2026-12-17",
+      "channel": "@NolanGouveia",
+      "channel_name": "Nolan Gouveia",
+      "reason": "queued",
+      "url": "https://www.youtube.com/shorts/eDd4OhbOZNo"
+    },
+    {
+      "video_id": "cI7BZOVGqvw",
+      "title": "My final Warning to all investors‼️",
+      "date": "2026-12-17",
+      "channel": "@FinancialEducation",
+      "channel_name": "Financial Ed",
+      "reason": "queued",
+      "url": "https://www.youtube.com/shorts/cI7BZOVGqvw"
+    },
+    {
+      "video_id": "0RUl5zs9r-0",
+      "title": "US National Debt Is Out of Control and 2027 Will Be Worse",
+      "date": "2026-12-16",
+      "channel": "@ClearValueTax",
+      "channel_name": "ClearValue Tax",
+      "reason": "queued",
+      "url": "https://www.youtube.com/shorts/0RUl5zs9r-0"
+    },
+    {
+      "video_id": "feVE15lwD4g",
+      "title": "Trump's 2027 Plan Starts On January 1st (Prepare Now)",
+      "date": "2026-12-16",
+      "channel": "@MinorityMindset",
+      "channel_name": "Minority Mindset",
+      "reason": "queued",
+      "url": "https://www.youtube.com/shorts/feVE15lwD4g"
+    },
+    {
+      "video_id": "w5ehXSZrvBA",
+      "title": "🚨This Dip Won’t Last: 5 Stocks to Buy BEFORE the 2027 Recovery 📈",
+      "date": "2026-12-15",
+      "channel": "@NolanGouveia",
+      "channel_name": "Nolan Gouveia",
+      "reason": "queued",
+      "url": "https://www.youtube.com/shorts/w5ehXSZrvBA"
+    },
+    {
+      "video_id": "QQhay_ggfAw",
+      "title": "New millionaires will be minted‼️",
+      "date": "2026-12-15",
+      "channel": "@FinancialEducation",
+      "channel_name": "Financial Ed",
+      "reason": "queued",
+      "url": "https://www.youtube.com/shorts/QQhay_ggfAw"
+    },
+    {
+      "video_id": "V7CnNz5gL3I",
+      "title": "Watch This Before You Place Another Trade",
+      "date": "2026-12-14",
+      "channel": "@InvestwithHenry",
+      "channel_name": "Invest w/ Henry",
+      "reason": "queued",
+      "url": "https://www.youtube.com/shorts/V7CnNz5gL3I"
+    },
+    {
+      "video_id": "D2BwOxjiL_Y",
+      "title": "The World Is Quietly Selling The Dollar (and buying this instead...)",
+      "date": "2026-12-14",
+      "channel": "@MinorityMindset",
+      "channel_name": "Minority Mindset",
+      "reason": "queued",
+      "url": "https://www.youtube.com/shorts/D2BwOxjiL_Y"
     },
     {
       "video_id": "M22_WiOpTis",
@@ -52,44 +430,8 @@
       "date": "2026-12-12",
       "channel": "@InTheMoneyAdam",
       "channel_name": "In The Money",
-      "reason": "failed",
+      "reason": "queued",
       "url": "https://www.youtube.com/shorts/tkwItdWTprI"
-    },
-    {
-      "video_id": "8CgUKgc4-Oo",
-      "title": "NVDA NOW QQQ STOCK ANALYSIS 🚨 DECEMBER 10 $NVDA",
-      "date": "2026-12-10",
-      "channel": "@overkilltrading",
-      "channel_name": "OverKill",
-      "reason": "queued",
-      "url": "https://www.youtube.com/shorts/8CgUKgc4-Oo"
-    },
-    {
-      "video_id": "Idoj4k9m8ew",
-      "title": "unknown",
-      "date": "2026-12-10",
-      "channel": "@overkilltrading",
-      "channel_name": "OverKill",
-      "reason": "queued",
-      "url": "https://www.youtube.com/shorts/Idoj4k9m8ew"
-    },
-    {
-      "video_id": "dSu6YLXeieU",
-      "title": "$SMCI & NBIS STOCK ANALYSIS 📈 DECEMBER 10",
-      "date": "2026-12-10",
-      "channel": "@overkilltrading",
-      "channel_name": "OverKill",
-      "reason": "queued",
-      "url": "https://www.youtube.com/shorts/dSu6YLXeieU"
-    },
-    {
-      "video_id": "8w5B2VeDGNM",
-      "title": "BITCOIN 🚨 TIME TO BUY OR WAIT? - DECEMBER 10",
-      "date": "2026-12-10",
-      "channel": "@overkilltrading",
-      "channel_name": "OverKill",
-      "reason": "queued",
-      "url": "https://www.youtube.com/shorts/8w5B2VeDGNM"
     },
     {
       "video_id": "bmmTGdy8JBA",
@@ -99,51 +441,6 @@
       "channel_name": "ClearValue Tax",
       "reason": "queued",
       "url": "https://www.youtube.com/shorts/bmmTGdy8JBA"
-    },
-    {
-      "video_id": "AdAGv4ZWnxo",
-      "title": "SNDK MU $TSLA STOCK ANALYSIS 📈 DECEMBER 9",
-      "date": "2026-12-09",
-      "channel": "@overkilltrading",
-      "channel_name": "OverKill",
-      "reason": "queued",
-      "url": "https://www.youtube.com/shorts/AdAGv4ZWnxo"
-    },
-    {
-      "video_id": "q7Pp787rFSE",
-      "title": "3 STOCKS TO WATCH RIGHT NOW! 📈 DECEMBER 9 $COIN",
-      "date": "2026-12-09",
-      "channel": "@overkilltrading",
-      "channel_name": "OverKill",
-      "reason": "queued",
-      "url": "https://www.youtube.com/shorts/q7Pp787rFSE"
-    },
-    {
-      "video_id": "B_yuCXk6ELo",
-      "title": "NVDA STOCK TESTING MAJOR SUPPORT 🚨 DECEMBER 9 $NVDA",
-      "date": "2026-12-09",
-      "channel": "@overkilltrading",
-      "channel_name": "OverKill",
-      "reason": "queued",
-      "url": "https://www.youtube.com/shorts/B_yuCXk6ELo"
-    },
-    {
-      "video_id": "V9ti20DkIig",
-      "title": "ETHEREUM TESTING MAJOR SUPPORT 🚨 DECEMBER 9 $ETH",
-      "date": "2026-12-09",
-      "channel": "@overkilltrading",
-      "channel_name": "OverKill",
-      "reason": "queued",
-      "url": "https://www.youtube.com/shorts/V9ti20DkIig"
-    },
-    {
-      "video_id": "BbqbT0kuG6s",
-      "title": "Richardson how to download the trading indicators 📈",
-      "date": "2026-12-05",
-      "channel": "@overkilltrading",
-      "channel_name": "OverKill",
-      "reason": "queued",
-      "url": "https://www.youtube.com/shorts/BbqbT0kuG6s"
     },
     {
       "video_id": "pE0XsA_62PM",
@@ -495,15 +792,6 @@
       "channel_name": "In The Money",
       "reason": "queued",
       "url": "https://www.youtube.com/shorts/oy9hRguWyAs"
-    },
-    {
-      "video_id": "iR6_GaTqlv8",
-      "title": "I'm Leveraged to the Tits in a Stock Market Bubble",
-      "date": "2025-10-29",
-      "channel": "@InTheMoneyAdam",
-      "channel_name": "In The Money",
-      "reason": "queued",
-      "url": "https://www.youtube.com/shorts/iR6_GaTqlv8"
     }
   ]
 }
